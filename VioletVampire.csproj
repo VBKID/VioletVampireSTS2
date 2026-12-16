@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>VioletVampire</AssemblyName>
+    <RootNamespace>VioletVampire</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="STS2.RitsuLib" />
+  </ItemGroup>
+
+  <!-- Configure Sts2Dir to point to your local Slay the Spire 2 installation
+       when compiling on a PC with the game installed. -->
+  <PropertyGroup Condition="'$(Sts2Dir)' != ''">
+    <GameDataDir>$(Sts2Dir)/SlayTheSpire2_Data/Managed</GameDataDir>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Sts2Dir)' != ''">
+    <Reference Include="sts2">
+      <HintPath>$(GameDataDir)/sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDataDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="SmartFormat">
+      <HintPath>$(GameDataDir)/SmartFormat.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+{
+  "id": "VioletVampire",
+  "name": "Violet Vampire",
+  "author": "VBKID",
+  "version": "0.1.0",
+  "description": "A vampire character mod featuring dual forms and blood mechanics.",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "dependencies": [
+    { "id": "STS2-RitsuLib" }
+  ]
+}
